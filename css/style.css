@@ -1,0 +1,165 @@
+/* Fontes */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+/* GERAL */
+body {
+    background-color: #65727c11;
+    font-family: "Montserrat", sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+ol {
+    list-style-type: none;
+    margin: 10px;
+    padding: 0;
+}
+
+/* FORMULÁRIO */
+#p1 {
+    margin-bottom: 30px;
+}
+
+form {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0, 0.2);
+    max-width: 400px;
+    width: 80%;
+    margin: auto;
+    font-weight: bold;
+}
+
+form label {
+    display: block;
+    margin-top: 10px;
+}
+
+#titulo, #descricao, #prazo {
+    width: 90%;
+}
+
+#prioridade {
+    width: 30%;
+}
+
+input {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 7px;
+    border-radius: 4px;
+    border: 1px solid #aaa;
+}
+
+/* BOTÕES */
+button {
+    font-weight: bold;
+    background-color: #48b848;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #039603;
+}
+
+/* PAINEL KANBAN */
+#p2 {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+#fazer, #fazendo, #feito {
+    width: 30%;
+    min-height: 300px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+#fazer {
+    background-color: #ffa366;
+}
+
+#fazendo {
+    background-color: #f3f58a;
+}
+
+#feito {
+    background-color: #90f886;
+}
+
+/* CARTÕES DAS TAREFAS */
+nav {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 5px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.2s;
+    overflow-wrap: anywhere;
+}
+
+nav:hover {
+    border: solid 2px #00abc9;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+nav button {
+    font-size: 12px;
+    padding: 7px;
+}
+
+/* PRIORIDADES */
+.baixa {
+    color: green;
+    font-weight: bold;
+}
+
+.media {
+    color: orange;
+    font-weight: bold;
+}
+
+.alta {
+    color: red;
+    font-weight: bold;
+}
+
+/* GRÁFICO */
+#grafico {
+    background-color: white;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 700px) {
+
+    #p2 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #fazer, #fazendo, #feito {
+        width: 90%;
+    }
+
+}

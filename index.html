@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+
+<body>
+    <h1>Painel de Kanban</h1>
+
+    <!-- Formulário -->
+    <div id="p1">
+
+        <form id="cadastro">
+
+            <h2 id="tituloForm">Cadastrar tarefa</h2>
+
+            <label for="titulo">Título:</label>
+            <input type="text" id="titulo" required>
+
+            <label for="descricao">Descrição:</label>
+            <input type="text" id="descricao" required>
+
+            <label for="prioridade">Prioridade:</label>
+            <ol>
+                <li>1 - Baixa</li>
+                <li>2 - Média</li>
+                <li>3 - Alta</li>
+            </ol>
+
+            <input type="number" id="prioridade" min="1" max="3" required>
+
+            <label for="prazo">Prazo para conclusão:</label>
+            <input type="date" id="prazo" required>
+
+            <button type="submit" id="botaoCadastrar">Cadastrar</button>
+
+        </form>
+
+    </div>
+    <a href="#grafico">| Gráfico | </a>
+    <a href="#p2">Painel</a>
+    <!-- PAINEL KANBAN -->
+    <div id="p2">
+
+        <div id="fazer">
+            <h2>A fazer</h2>
+            <h3>Quantidade: <span id="qFazer">0</span></h3>
+        </div>
+
+        <div id="fazendo">
+            <h2>Em andamento</h2>
+            <h3>Quantidade: <span id="qFazendo">0</span></h3>
+        </div>
+
+        <div id="feito">
+            <h2>Concluídas</h2>
+            <h3>Quantidade: <span id="qFeito">0</span></h3>
+        </div>
+
+    </div>
+    <a href="#p1">Formulário</a>
+    <!-- GRÁFICO -->
+    <div id="grafico">
+        <h2>Distribuição das tarefas</h2>
+        <canvas id="meuGrafico"></canvas>
+    </div>
+
+    <!-- BIBLIOTECAS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
